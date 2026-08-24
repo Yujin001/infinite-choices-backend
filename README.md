@@ -42,6 +42,17 @@ cd "C:\Simulation\Backend - System"
 npm run migrate
 ```
 
+## Terminal life story stream
+
+With the API running, start the human-readable event stream from the backend directory:
+
+```text
+$env:SIMULATION_API="http://localhost:3001"
+npm run watch
+```
+
+The Watcher resumes the `observatory` simulation and prints only committed events. Each line includes simulation time, actors, the observed action or consequence, location, and source event ID. Press `Ctrl+C` to stop the terminal stream; stopping the stream does not stop the simulation worker.
+
 If the database has not been created yet, run this first:
 
 ```text

@@ -7,6 +7,7 @@
     "build": "tsc --noEmit",
     "migrate": "tsx scripts/migrate.ts",
     "ensure:database": "tsx scripts/ensure-database.ts",
+    "watch": "tsx scripts/watch.ts",
     "start": "tsx src/server.ts",
     "test": "vitest run",
     "test:watch": "vitest"
